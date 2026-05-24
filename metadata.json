@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 헤이미쉬",
+  "description": "누수탐지 및 피해복구 전문 업체 \u0027헤이미쉬\u0027의 신뢰성 있고 편리한 예약/연락 서비스 홈페이지",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
